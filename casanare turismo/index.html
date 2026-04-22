@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turismo en Casanare</title>
+<link rel="stylesheet" href="stilo.css">
+</head>
+<body>
+<header class="encabezado-principal">
+<div class="contenedor-logo-nombre">
+<img src="https://copilot.microsoft.com/th/id/BCO.85575431-b231-4995-837d-cc7003253ca0.png" alt="Logo Casanare" class="logo-casanare">
+<h1 class="titulo-pagina">Viaja Casanare</h1>
+</div>
+<nav class="menu-principal">
+<ul>
+<li><a href="#lugares">Lugares</a></li>
+<li><a href="#gastronomia">Gastronomía</a></li>
+<li><a href="#cultura">Cultura</a></li>
+<li><a href="#mapa">Mapa</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+</header>
+<section id="lugares">
+<h2>Lugares Turísticos</h2>
+<p>Descubre los destinos más emblemáticos de Casanare: Sumérgete en la magia de Casanare, tierra de atardeceres infinitos, sabanas doradas y cultura llanera que vibra con cada nota de joropo. Desde los paisajes únicos de Caño Cristales hasta la calidez de Yopal, este rincón de Colombia te espera con sabores auténticos, tradiciones vivas y una naturaleza que te deja sin aliento. Ven a vivir la experiencia llanera, donde cada paso es una historia y cada mirada, un poema.
+    
+</p>
+
+<div id="map" style="height: 250px; width: 100%; max-width: 600px; margin: 20px auto; border: 2px solid #ccc; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"></div>
+
+
+<li><button onclick="mostrarUbicacion(5.3501, -72.3999)">📍 GHL Style Hotel Yopal</button></li>
+<li><button onclick="mostrarUbicacion(5.3375, -72.3950)">📍 El Llanerazo</button></li>
+<li><button onclick="mostrarUbicacion(5.3379, -72.3935)">📍 Asadero El Fogón Llanero</button></li>
+<li><button onclick="mostrarUbicacion(5.3387, -72.3942)">📍 Restaurante La Mamona</button></li>
+</ul>
+
+    <script src="https://cdn.botpress.cloud/webchat/v3.3/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2025/10/30/12/20251030125141-IEFDHG7V.js" defer></script>
+    
+<div class="galeria">
+  <button onclick="mostrarUbicacion(5.1234, -71.9876)">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.7C11uS_VJEJ5tJgcZ64iVAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ubicación El Morro" width="200" height="200">
+  </button>
+  <button onclick="mostrarUbicacion(5.6789, -72.1234)">
+    <img src="https://comisionfilmicacolombia.com/wp-content/uploads/2023/10/Casanare-Yopal-Parque-El-Resurgimiento-15-1.jpg" alt="Ubicación Parque El Resurgimiento" width="200" height="200">
+  </button>
+  <button onclick="mostrarUbicacion(5.3371, -72.3952)">
+    <img src="https://viajerocasual.com/wp-content/uploads/2021/10/mejores-hoteles-en-yopal-el-atajo.jpg" alt="Ubicación Hotel El Atajo" width="200" height="200">
+  </button>
+  <button onclick="mostrarUbicacion(5.34998, -72.40005)">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.YXmwbCI8OQ4ewzM1wCOvfAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ubicación Hotel Estelar Yopal" width="200" height="200">
+  </button>
+  <button onclick="mostrarUbicacion(5.3501, -72.3999)">
+    <img src="https://www.ghlhoteles.com/cache/10/ae/10aea1c068cbeb09eddce3dc65ec92fe.jpg" alt="Ubicación Parque El Resurgimiento" width="200" height="200">
+  </button>
+  <button onclick="mostrarUbicacion(5,19646, -72,08805)">
+    <img src="https://2.bp.blogspot.com/-s6XixdeBknU/VW0lj8D0QdI/AAAAAAAAAIY/nPqp_vQej9o/s1600/mirador.JPG" alt="Ubicación El Morro" width="200" height="200">
+  </button>
+  
+</div>
+<link rel="stylesheet" href="styles.css">
+</section>
+<section id="gastronomia">
+<h2>🍽️ Gastronomía Típica de Casanare</h2>
+<section id="galeria-gastronomia">
+  <h2>🍽️ Platos Típicos de Casanare</h2>
+  <div class="grid-gastronomia">
+    <div class="plato">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.fAt4XH0Sm4WMpZmQPfS00gHaEq?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mamona">
+      <p>Mamona</p>
+    </div>
+    <div class="plato">
+      <img src="https://tse1.mm.bing.net/th/id/OIP._oOJKFat1zN2Jk4G42zFdQHaEW?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chigüiro al horno">
+      <p>Chigüiro al horno</p>
+    </div>
+    <div class="plato">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.i4sjuQxNRGmhrie-2payoQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Guiso de morrocoy">
+      <p>Guiso de morrocoy</p>
+    </div>
+    <div class="plato">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.7XcYkoGHL0-LDTZQym1dtAHaEk?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pisillo de carne seca">
+      <p>Pisillo de carne seca</p>
+    </div>
+    <div class="plato">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.Cmjn5Apz2RyPkISw2t3NtQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sancocho llanero">
+      <p>Sancocho llanero</p>
+    </div>
+  </div>
+</section>
+
+<div id="mapa-gastronomia" style="height: 500px;"></div>
+<h3>Platos Principales</h3>
+<ul>
+<li><strong>Mamona:</strong> Ternera joven asada con yuca, guacamole y ají casero.</li>
+<li><strong>Chigüiro al horno:</strong> Carne silvestre con arroz y ensalada.</li>
+<li><strong>Guiso de morrocoy:</strong> Tortuga cocida con tomate y cebolla.</li>
+<li><strong>Pisillo de carne seca:</strong> Carne desmechada con arroz y plátano.</li>
+<li><strong>Sancocho llanero:</strong> Sopa con carne, yuca y mazorca.</li>
+</ul>
+<h3>Postres Tradicionales</h3>
+<ul>
+<li><strong>Cuajada con melao:</strong> Queso fresco con miel de panela.</li>
+<li><strong>Dulce de papaya:</strong> Papaya cocida con azúcar y canela.</li>
+<li><strong>Arroz con leche:</strong> Leche fresca con arroz y canela.</li>
+</ul>
+<h3>Bebidas Típicas</h3>
+<ul>
+<li><strong>Guarapo de caña:</strong> Fermentado de jugo de caña.</li>
+<li><strong>Masato:</strong> Bebida espesa de arroz o yuca.</li>
+<li><strong>Chicha de maíz:</strong> Maíz molido y fermentado.</li>
+<li><strong>Majule:</strong> Refresco de plátano topocho cocido.</li>
+</ul>
+<h3>🛒 Dónde Degustar</h3>
+<ul>
+<li><strong>Restaurantes típicos:</strong> El Llanerazo, El Fogón, La Mamona.</li>
+<li><strong>Ferias:</strong> Torneo del Joropo y Festival de la Bandola.</li>
+<li><strong>Mercados:</strong> Mercado Central de Yopal y plazas rurales.</li>
+</ul>
+</section>
+<section id="cultura">
+<h2>Cultura Llanera</h2>
+<ul>
+<li>Joropo</li>
+<li>Coleo</li>
+<li>Ferias y fiestas</li>
+</ul>
+</section>
+<section id="mapa">
+<h2>Mapa Interactivo</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.751184230764!2d-72.398!3d5.337!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e6f9b7c9c9c9c9c%3A0x9c9c9c9c9c9c9c9c!2sCasanare!5e0!3m2!1ses!2sco!4v1660000000000" allowfullscreen="" loading="lazy"></iframe>
+</section>
+<section id="contacto">
+<h2>Contacto</h2>
+<form>
+<input type="text" name="name" placeholder="Tu nombre">
+<input type="email" name="email" placeholder="Tu correo">
+<textarea name="message" placeholder="Tu mensaje"></textarea>
+<button type="submit">Enviar</button>
+</form>
+<div class="social-links">
+<a href="https://facebook.com" target="_blank">Facebook</a>
+<a href="https://instagram.com" target="_blank">Instagram</a>
+</div>
+</section>
+<script src="script.js"></script>
+<script>
+var mapa = L.map('map').setView([5.35, -72.4], 8);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+attribution: '© OpenStreetMap contributors'
+}).addTo(mapa);
+var marcador;
+function mostrarUbicacion(lat, lng) {
+if (marcador) {
+mapa.removeLayer(marcador);
+}
+marcador = L.marker([lat, lng]).addTo(mapa);
+mapa.setView([lat, lng], 13);
+}
+var mapaGastro = L.map('mapa-gastronomia').setView([5.3375, -72.3950], 14);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+attribution: '&copy; OpenStreetMap contributors'
+}).addTo(mapaGastro);
+</script>
+</body>
+</html>

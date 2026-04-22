@@ -1,0 +1,190 @@
+:root {
+  --verde-sabana: #6BA368;
+  --amarillo-sol: #F4C542;
+  --naranja-tierra: #E07A5F;
+  --azul-rio: #4A90E2;
+  --gris-fondo: #1E1E1E;
+  --gris-claro: #2C2C2C;
+  --texto-claro: #FFFFFF;
+  --acento: #00FFC2;
+  --fuente-base: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente-base);
+  background-color: var(--gris-fondo);
+  color: var(--texto-claro);
+  scroll-behavior: smooth;
+}
+
+/* Encabezado futurista */
+.encabezado-principal {
+  background: linear-gradient(90deg, var(--verde-sabana), var(--azul-rio));
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 0 20px var(--acento);
+}
+.menu-principal {
+  background-color: #f0f0f0;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 10px 20px;
+  width: fit-content;
+  margin: 20px auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+#map {
+  height: 250px;
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.grid-gastronomia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;
+}
+
+.plato {
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.plato img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.plato p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.menu-principal ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+
+.menu-principal a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.menu-principal a:hover {
+  background-color: #dcdcdc;
+}
+
+.contenedor-logo-nombre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-casanare {
+  width: 120px;
+  height: auto;
+  filter: drop-shadow(0 0 10px var(--acento));
+}
+
+.titulo-pagina {
+  font-size: 3em;
+  font-weight: 700;
+  margin: 10px 0 0;
+  color: var(--texto-claro);
+  text-shadow: 0 0 10px var(--acento);
+}
+.galeria img {
+  transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* Menú de navegación */
+.menu-principal ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.menu-principal li a {
+  color: var(--texto-claro);
+  text-decoration: none;
+  font-size: 1.2em;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: var(--gris-claro);
+  transition: all 0.3s ease;
+}
+
+.menu-principal li a:hover {
+  background-color: var(--acento);
+  color: var(--gris-fondo);
+  box-shadow: 0 0 10px var(--acento);
+}
+
+/* Secciones */
+section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+  background-color: var(--gris-claro);
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,255,194,0.2);
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 2.5em;
+  color: var(--acento);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.titulo-pagina {
+  font-size: 4.5em; /* Aumenta el tamaño del título */
+  font-weight: 800;
+  margin: 10px 0 0;
+  color: var(--texto-claro);
+  text-shadow: 0 0 15px var(--acento), 0 0 5px var(--azul-rio);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.galeria button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
